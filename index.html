@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Builderz — Software Development Team</title>
+    <meta
+      name="description"
+      content="Builderz helps businesses build and manage world-class development teams."
+    />
+
+    <!-- DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="m-0 box-border bg-white text-[#02073E]">
+    <header class="bg-[#F6F8FB]">
+      <div class="min-h-screen px-5 py-6 sm:px-8 lg:px-12">
+        <nav
+          class="mx-auto flex max-w-7xl items-center justify-between"
+          aria-label="Main navigation"
+        >
+          <a
+            href="#"
+            class="flex items-center gap-2 text-2xl font-semibold text-[#02073E]"
+          >
+            <img class="w-14 sm:w-16" src="logo.png" alt="Builderz logo" />
+            <span>Builderz</span>
+          </a>
+
+          <div class="hidden items-center gap-8 lg:flex">
+            <a href="#home" class="font-medium transition hover:text-[#8D448B]">
+              Home
+            </a>
+
+            <a
+              href="#features"
+              class="font-medium transition hover:text-[#8D448B]"
+            >
+              Features
+            </a>
+
+            <a
+              href="#about"
+              class="font-medium transition hover:text-[#8D448B]"
+            >
+              About
+            </a>
+
+            <a
+              href="#tutorials"
+              class="font-medium transition hover:text-[#8D448B]"
+            >
+              Tutorials
+            </a>
+
+            <a
+              href="#contact"
+              class="font-medium transition hover:text-[#8D448B]"
+            >
+              Contact
+            </a>
+          </div>
+
+          <div class="hidden lg:block">
+            <button
+              class="h-11 rounded-md border border-[#8D448B] px-7 font-medium text-[#8D448B] transition hover:bg-[#8D448B] hover:text-white"
+            >
+              Register
+            </button>
+          </div>
+
+          <button
+            id="menu-btn"
+            class="lg:hidden text-xl"
+            aria-label="Open menu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div
+            id="mobile-menu"
+            class="hidden absolute left-0 top-20 w-full bg-white/60 backdrop-blur-xl border border-white/30 shadow-xl lg:hidden"
+          >
+            <div class="flex flex-col gap-4 p-6">
+              <a href="#home">Home</a>
+              <a href="#features">Features</a>
+              <a href="#about">About</a>
+              <a href="#tutorials">Tutorials</a>
+              <a href="#contact">Contact</a>
+
+              <button class="rounded-md bg-[#8D448B] px-2 py-1 text-white">
+                Register
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <section
+          id="home"
+          class="mx-auto flex max-w-7xl flex-col items-center gap-12 py-16 sm:py-20 lg:flex-row lg:justify-between lg:py-28"
+        >
+          <div class="w-full max-w-2xl text-center lg:text-left">
+            <h1
+              class="text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl"
+            >
+              Great software is built with amazing developers
+            </h1>
+
+            <p
+              class="mx-auto mt-6 max-w-xl text-base leading-8 text-[#343D48] sm:text-lg lg:mx-0"
+            >
+              We help build and manage a team of world-class developers to bring
+              your vision to life.
+            </p>
+
+            <form id="subscribe-form" class="...">
+              <input
+                id="email"
+                type="email"
+                placeholder="Subscribe newsletter"
+                aria-label="Email address"
+                class="h-14 flex-1 rounded-lg border border-gray-200 bg-white px-5"
+              />
+
+              <button
+                type="submit"
+                class="h-14 rounded-lg bg-[#8D448B] px-8 font-medium text-white"
+              >
+                Subscribe
+              </button>
+            </form>
+
+            <p id="message" class="mt-3 text-sm"></p>
+          </div>
+
+          <div class="w-full max-w-xl">
+            <img
+              class="mx-auto w-full"
+              src="banner.png"
+              alt="Software development team illustration"
+            />
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+      <section id="features" class="px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div class="mx-auto max-w-7xl">
+          <div class="text-center">
+            <p class="font-medium text-[#8D448B]">Quality Features</p>
+
+            <h2 class="mt-2 text-3xl font-semibold text-[#0F2137] sm:text-4xl">
+              Meet exciting features of our platform
+            </h2>
+          </div>
+
+          <div
+            class="mt-14 grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <article class="text-center">
+              <div
+                class="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl bg-[#F6F8FB]"
+              >
+                <img
+                  class="h-16 w-16 object-contain"
+                  src="okh1.png"
+                  alt="Customization icon"
+                />
+              </div>
+
+              <h3 class="mt-5 text-lg font-semibold">
+                Unlimited Customization
+              </h3>
+
+              <p class="mt-3 leading-7 text-[#343D48]">
+                Create flexible solutions that match your business needs.
+              </p>
+            </article>
+
+            <article class="text-center">
+              <div
+                class="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl bg-[#F6F8FB]"
+              >
+                <img
+                  class="h-16 w-16 object-contain"
+                  src="okh1.png"
+                  alt="Team icon"
+                />
+              </div>
+
+              <h3 class="mt-5 text-lg font-semibold">Professional Team</h3>
+
+              <p class="mt-3 leading-7 text-[#343D48]">
+                Work with experienced developers focused on quality.
+              </p>
+            </article>
+
+            <article class="text-center">
+              <div
+                class="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl bg-[#F6F8FB]"
+              >
+                <img
+                  class="h-16 w-16 object-contain"
+                  src="okh1.png"
+                  alt="Support icon"
+                />
+              </div>
+
+              <h3 class="mt-5 text-lg font-semibold">Reliable Support</h3>
+
+              <p class="mt-3 leading-7 text-[#343D48]">
+                Get reliable assistance throughout your development journey.
+              </p>
+            </article>
+
+            <article class="text-center">
+              <div
+                class="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl bg-[#F6F8FB]"
+              >
+                <img
+                  class="h-16 w-16 object-contain"
+                  src="okh1.png"
+                  alt="Performance icon"
+                />
+              </div>
+
+              <h3 class="mt-5 text-lg font-semibold">High Performance</h3>
+
+              <p class="mt-3 leading-7 text-[#343D48]">
+                Build fast, scalable, and performance-focused products.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div
+          class="mx-auto flex max-w-7xl flex-col items-center gap-12 lg:flex-row lg:gap-20"
+        >
+          <div class="w-full lg:w-1/2">
+            <img
+              class="mx-auto w-full max-w-xl"
+              src="about.png"
+              alt="Developers working together"
+            />
+          </div>
+
+          <div class="w-full lg:w-1/2">
+            <p class="font-medium text-[#8D448B]">Why Choose Us</p>
+
+            <h2
+              class="mt-3 text-4xl font-semibold leading-tight text-[#0F2137] sm:text-5xl"
+            >
+              Boost your agency by choosing Ninja Developers
+            </h2>
+
+            <p class="mt-6 text-lg leading-8 text-[#343D48]">
+              Create custom digital experiences that convert more visitors into
+              customers with a team that understands your goals.
+            </p>
+
+            <div class="mt-7 space-y-5">
+              <div class="flex items-center gap-3">
+                <i
+                  class="fa-solid fa-circle-check text-[#8D448B]"
+                  aria-hidden="true"
+                ></i>
+                <span class="text-lg">Unlimited design possibilities</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <i
+                  class="fa-solid fa-circle-check text-[#8D448B]"
+                  aria-hidden="true"
+                ></i>
+                <span class="text-lg">Experienced development team</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <i
+                  class="fa-solid fa-circle-check text-[#8D448B]"
+                  aria-hidden="true"
+                ></i>
+                <span class="text-lg">Modern and scalable solutions</span>
+              </div>
+            </div>
+
+            <button
+              class="mt-8 rounded-md bg-[#8D448B] px-7 py-3 font-medium text-white transition hover:bg-[#713570]"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-[#F6F8FB] px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div class="mx-auto max-w-6xl">
+          <div class="text-center">
+            <h2
+              class="text-3xl font-semibold leading-tight text-[#0F2137] sm:text-5xl"
+            >
+              Leading companies trust us<br class="hidden sm:block" />
+              to develop software
+            </h2>
+
+            <p
+              class="mx-auto mt-6 max-w-2xl text-base leading-8 text-[#343D48] sm:text-lg"
+            >
+              We believe everyone should have access to high-quality software
+              and reliable digital solutions.
+            </p>
+
+            <a
+              href="#"
+              class="mt-6 inline-flex items-center gap-2 font-medium text-[#8D448B] transition hover:text-[#713570]"
+            >
+              Explore Details
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="mt-10 overflow-hidden rounded-xl shadow-xl">
+            <div class="relative aspect-video w-full">
+              <iframe
+                class="absolute inset-0 h-full w-full"
+                src="https://www.youtube.com/embed/K4ZG69rO7b8"
+                title="Builderz software development video"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div class="mx-auto max-w-5xl text-center">
+          <p class="font-medium text-[#8D448B]">Customer Comments</p>
+
+          <h2 class="mt-2 text-3xl font-semibold text-[#0F2137] sm:text-4xl">
+            Why customers love us
+          </h2>
+
+          <blockquote
+            class="mt-12 text-2xl font-light leading-relaxed text-[#343D48] sm:text-4xl"
+          >
+            “They are doing an amazing job with 100% customer satisfaction. We
+            love their work and would like to work with them again.”
+          </blockquote>
+
+          <div
+            class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
+          >
+            <div class="flex items-center justify-center gap-3">
+              <img
+                class="h-12 w-12 rounded-full object-cover"
+                src="man1.avif"
+                alt="Pierre Hackett"
+              />
+
+              <div class="text-left">
+                <h3 class="font-semibold text-[#0F2137]">Pierre Hackett</h3>
+                <p class="text-sm text-[#343D48]">VP of Engineering</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-center gap-3">
+              <img
+                class="h-12 w-12 rounded-full object-cover"
+                src="man1.avif"
+                alt="John Smith"
+              />
+
+              <div class="text-left">
+                <h3 class="font-semibold text-[#0F2137]">John Smith</h3>
+                <p class="text-sm text-[#343D48]">Product Manager</p>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-center gap-3">
+              <img
+                class="h-12 w-12 rounded-full object-cover"
+                src="man1.avif"
+                alt="David Clark"
+              />
+
+              <div class="text-left">
+                <h3 class="font-semibold text-[#0F2137]">David Clark</h3>
+                <p class="text-sm text-[#343D48]">Creative Director</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
+        <div
+          class="mx-auto flex max-w-7xl flex-col items-center gap-12 lg:flex-row lg:gap-20"
+        >
+          <div class="w-full lg:w-1/2">
+            <p class="font-medium text-[#8D448B]">Customer Support</p>
+
+            <h2
+              class="mt-3 text-4xl font-semibold leading-tight text-[#0F2137] sm:text-5xl"
+            >
+              Free customer support to ensure everything works as expected
+            </h2>
+
+            <p class="mt-6 text-lg leading-8 text-[#343D48]">
+              We offer a risk-free trial period of up to two weeks. You only pay
+              when you're happy with the developer and ready to continue.
+            </p>
+
+            <p class="mt-5 leading-7 text-[#343D48]/70">
+              If you're unsatisfied, we'll help fix the issues and make sure the
+              experience meets your expectations.
+            </p>
+
+            <button
+              class="mt-8 rounded-md bg-[#8D448B] px-7 py-3 font-medium text-white transition hover:bg-[#713570]"
+            >
+              Contact Support
+            </button>
+          </div>
+
+          <div class="w-full lg:w-1/2">
+            <img
+              class="mx-auto w-full max-w-xl rounded-xl"
+              src="girl.png"
+              alt="Customer support illustration"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="tutorials"
+        class="bg-[#F3F4F5] px-5 py-20 sm:px-8 lg:px-12 lg:py-24"
+      >
+        <div class="mx-auto max-w-7xl">
+          <div class="text-center">
+            <p class="font-medium text-[#8D448B]">Quality Content</p>
+
+            <h2 class="mt-2 text-3xl font-semibold text-[#0F2137] sm:text-4xl">
+              Tutorials that people love most
+            </h2>
+          </div>
+
+          <div
+            class="mt-12 grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3"
+          >
+            <article
+              class="overflow-hidden rounded-xl bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+            >
+              <img
+                class="h-56 w-full object-cover"
+                src="work1.jpeg"
+                alt="Prototype design tutorial"
+              />
+
+              <div class="p-6">
+                <h3 class="text-xl font-semibold leading-8 text-[#0F2137]">
+                  How to work with prototype design using Adobe XD
+                </h3>
+
+                <p class="mt-4 text-[#343D48]">
+                  <i class="fa-regular fa-comment mr-2" aria-hidden="true"></i>
+                  22 Comments
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="overflow-hidden rounded-xl bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+            >
+              <img
+                class="h-56 w-full object-cover"
+                src="work1.jpeg"
+                alt="UI design tutorial"
+              />
+
+              <div class="p-6">
+                <h3 class="text-xl font-semibold leading-8 text-[#0F2137]">
+                  A practical guide to creating modern UI designs
+                </h3>
+
+                <p class="mt-4 text-[#343D48]">
+                  <i class="fa-regular fa-comment mr-2" aria-hidden="true"></i>
+                  22 Comments
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="overflow-hidden rounded-xl bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl"
+            >
+              <img
+                class="h-56 w-full object-cover"
+                src="work1.jpeg"
+                alt="Web development tutorial"
+              />
+
+              <div class="p-6">
+                <h3 class="text-xl font-semibold leading-8 text-[#0F2137]">
+                  Build responsive websites with modern techniques
+                </h3>
+
+                <p class="mt-4 text-[#343D48]">
+                  <i class="fa-regular fa-comment mr-2" aria-hidden="true"></i>
+                  22 Comments
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="px-5 sm:px-8 lg:px-12">
+        <div
+          class="relative mx-auto -mt-10 flex max-w-6xl flex-col items-center justify-between gap-7 rounded-xl bg-[#8D448B] px-6 py-10 sm:px-10 md:flex-row md:py-12 lg:px-16"
+        >
+          <h2
+            class="text-center text-3xl font-semibold leading-tight text-white md:text-left md:text-4xl"
+          >
+            Hire the world's best developers
+            <br class="hidden sm:block" />
+            and designers around!
+          </h2>
+
+          <button
+            class="shrink-0 rounded-md bg-white px-7 py-3 text-lg font-medium text-[#8D448B] transition hover:bg-gray-100"
+          >
+            Hire Developer
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="px-5 pb-8 pt-16 sm:px-8 lg:px-12">
+      <div
+        class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 border-t border-gray-200 pt-8 md:flex-row"
+      >
+        <a href="#" class="flex items-center gap-2 font-medium text-[#343D48]">
+          <img class="w-10" src="logo.png" alt="Builderz logo" />
+          <span>Copyright © 2019 Builderz, Inc.</span>
+        </a>
+
+        <div
+          class="flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm text-[#343D48]"
+        >
+          <a class="transition hover:text-[#8D448B]" href="#home"> Home </a>
+
+          <a class="transition hover:text-[#8D448B]" href="#"> Advertise </a>
+
+          <a class="transition hover:text-[#8D448B]" href="#contact">
+            Support
+          </a>
+
+          <a class="transition hover:text-[#8D448B]" href="#"> Marketing </a>
+
+          <a class="transition hover:text-[#8D448B]" href="#"> FAQ </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
